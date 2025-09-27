@@ -13,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'Primera prueba',
       theme: ThemeData(
-       //Esto no sirve para nada
+       //Este cambio se hizo en GITHUB
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       home: const MyHomePage(title: 'Pagina prueba'),
